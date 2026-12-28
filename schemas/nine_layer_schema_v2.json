@@ -1,0 +1,971 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://elzad-derm-date.local/schemas/nine_layer_schema_v2.json",
+ "title": "ELZAD DERM 9-layer record (elzad-derm-record/1.0) - schema derived from Tier A/B backup records",
+ "type": "object",
+ "properties": {
+  "schema": {
+   "type": "string",
+   "x-observed-values": {
+    "\"elzad-derm-record/1.0\"": 3368
+   }
+  },
+  "image_id": {
+   "type": "string",
+   "x-observed-distinct-values": 2946
+  },
+  "pair_id": {
+   "type": "string",
+   "x-observed-distinct-values": 1689
+  },
+  "icd_version": {
+   "type": "string",
+   "x-observed-values": {
+    "\"ICD-11 MMS 2025-01\"": 3368
+   }
+  },
+  "icd11_code": {
+   "type": "string",
+   "x-observed-distinct-values": 703
+  },
+  "disease_id": {
+   "type": "string",
+   "x-observed-distinct-values": 1634
+  },
+  "disease_zh": {
+   "type": "string",
+   "x-observed-distinct-values": 1633
+  },
+  "disease_en": {
+   "type": "string",
+   "x-observed-distinct-values": 1635
+  },
+  "category_code": {
+   "type": "string",
+   "x-observed-values": {
+    "\"C20\"": 243,
+    "\"C02\"": 217,
+    "\"C23\"": 205,
+    "\"C15\"": 190,
+    "\"C13\"": 180,
+    "\"C01\"": 171,
+    "\"C22\"": 164,
+    "\"C07\"": 138,
+    "\"C03\"": 135,
+    "\"C04\"": 127,
+    "\"C08\"": 125,
+    "\"C12\"": 125,
+    "\"C17\"": 120,
+    "\"C16\"": 117,
+    "\"C19\"": 110,
+    "\"C09\"": 107,
+    "\"C06\"": 97,
+    "\"C18\"": 97,
+    "\"C05\"": 87,
+    "\"C21\"": 82,
+    "\"C10\"": 80,
+    "\"C24\"": 79,
+    "\"C11\"": 76,
+    "\"C28\"": 68,
+    "\"C14\"": 54,
+    "\"C26\"": 50,
+    "\"C25\"": 44,
+    "\"C27\"": 32,
+    "\"C30\"": 31,
+    "\"C29\"": 17
+   }
+  },
+  "background": {
+   "type": "object",
+   "properties": {
+    "anatomical_site": {
+     "type": "string",
+     "x-observed-distinct-values": 114
+    },
+    "fitzpatrick_skin_type": {
+     "type": "string",
+     "x-observed-values": {
+      "\"无法判断\"": 3368
+     }
+    },
+    "age_group": {
+     "type": "string",
+     "x-observed-values": {
+      "\"无法判断\"": 3368
+     }
+    }
+   },
+   "required": [
+    "age_group",
+    "anatomical_site",
+    "fitzpatrick_skin_type"
+   ],
+   "additionalProperties": false
+  },
+  "layer1_morphology": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "term_id": {
+      "type": "string",
+      "x-observed-distinct-values": 49
+     },
+     "zh": {
+      "type": "string",
+      "x-observed-distinct-values": 49
+     },
+     "en": {
+      "type": "string",
+      "x-observed-distinct-values": 49
+     },
+     "category": {
+      "type": "string",
+      "x-observed-values": {
+       "\"primary\"": 2246,
+       "\"color\"": 2010,
+       "\"secondary\"": 1185,
+       "\"distribution\"": 1105,
+       "\"border\"": 200,
+       "\"surface\"": 176
+      }
+     },
+     "layer": {
+      "type": "integer",
+      "x-observed-values": {
+       "1": 6922
+      }
+     },
+     "core": {
+      "type": "boolean",
+      "x-observed-values": {
+       "false": 5815,
+       "true": 1107
+      }
+     },
+     "status": {
+      "type": "string",
+      "x-observed-values": {
+       "\"present\"": 5792,
+       "\"indeterminate\"": 1130
+      }
+     },
+     "location": {
+      "type": "string",
+      "x-observed-values": {
+       "\"whole_lesion\"": 5714,
+       "\"multiple_sites\"": 627,
+       "\"centre\"": 461,
+       "\"periphery\"": 120
+      }
+     },
+     "local_roi": {
+      "type": "null",
+      "x-observed-values": {
+       "null": 6922
+      }
+     },
+     "visible_evidence": {
+      "type": "string",
+      "x-observed-distinct-values": 308
+     },
+     "pitfall_note": {
+      "type": "string",
+      "x-observed-values": {
+       "\"\"": 5792,
+       "\"病种先验特征，图注未明示，待人工看图复核\"": 1130
+      }
+     },
+     "review_status": {
+      "type": "string",
+      "x-observed-values": {
+       "\"待复核\"": 6922
+      }
+     },
+     "observation_id": {
+      "type": "string",
+      "x-observed-values": {
+       "\"OBS-T01-01\"": 1349,
+       "\"OBS-A01-01\"": 1030,
+       "\"OBS-T01-02\"": 951,
+       "\"OBS-A01-02\"": 713,
+       "\"OBS-T01-03\"": 707,
+       "\"OBS-A01-03\"": 518,
+       "\"OBS-T01-04\"": 464,
+       "\"OBS-A01-04\"": 350,
+       "\"OBS-T01-05\"": 261,
+       "\"OBS-A01-05\"": 194,
+       "\"OBS-T01-06\"": 119,
+       "\"OBS-A01-06\"": 99,
+       "\"OBS-A01-07\"": 52,
+       "\"OBS-T01-07\"": 48,
+       "\"OBS-T01-08\"": 23,
+       "\"OBS-A01-08\"": 17,
+       "\"OBS-T01-09\"": 10,
+       "\"OBS-A01-09\"": 8,
+       "\"OBS-A01-10\"": 4,
+       "\"OBS-A01-11\"": 2,
+       "\"OBS-T01-10\"": 2,
+       "\"OBS-A01-12\"": 1
+      }
+     }
+    },
+    "required": [
+     "category",
+     "core",
+     "en",
+     "layer",
+     "local_roi",
+     "location",
+     "observation_id",
+     "pitfall_note",
+     "review_status",
+     "status",
+     "term_id",
+     "visible_evidence",
+     "zh"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "layer2_visual_pattern_and_roi": {
+   "type": "object",
+   "properties": {
+    "patterns": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "term_id": {
+        "type": "string",
+        "x-observed-distinct-values": 14
+       },
+       "zh": {
+        "type": "string",
+        "x-observed-values": {
+         "\"环形\"": 81,
+         "\"线状\"": 77,
+         "\"圆形/椭圆形\"": 68,
+         "\"簇集\"": 56,
+         "\"不规则\"": 49,
+         "\"网状\"": 34,
+         "\"领圈状鳞屑\"": 14,
+         "\"完全中央清除\"": 13,
+         "\"弧形/多环形\"": 13,
+         "\"靶形\"": 12,
+         "\"卫星灶\"": 10,
+         "\"整体隆起明显\"": 8,
+         "\"隆起活动缘\"": 8,
+         "\"中央相对变淡\"": 6
+        }
+       },
+       "en": {
+        "type": "string",
+        "x-observed-values": {
+         "\"annular\"": 81,
+         "\"linear\"": 77,
+         "\"round / oval\"": 68,
+         "\"grouped / herpetiform\"": 56,
+         "\"irregular outline\"": 49,
+         "\"reticular\"": 34,
+         "\"collarette of scale\"": 14,
+         "\"central clearing\"": 13,
+         "\"arciform / polycyclic\"": 13,
+         "\"target / iris\"": 12,
+         "\"satellite lesions\"": 10,
+         "\"marked overall elevation\"": 8,
+         "\"raised active border\"": 8,
+         "\"relative central pallor\"": 6
+        }
+       },
+       "category": {
+        "type": "string",
+        "x-observed-values": {
+         "\"configuration\"": 390,
+         "\"local\"": 59
+        }
+       },
+       "layer": {
+        "type": "integer",
+        "x-observed-values": {
+         "2": 449
+        }
+       },
+       "core": {
+        "type": "boolean",
+        "x-observed-values": {
+         "false": 341,
+         "true": 108
+        }
+       },
+       "status": {
+        "type": "string",
+        "x-observed-values": {
+         "\"present\"": 334,
+         "\"indeterminate\"": 115
+        }
+       },
+       "location": {
+        "type": "string",
+        "x-observed-values": {
+         "\"whole_lesion\"": 368,
+         "\"periphery\"": 49,
+         "\"multiple_sites\"": 27,
+         "\"centre\"": 5
+        }
+       },
+       "local_roi": {
+        "type": "null",
+        "x-observed-values": {
+         "null": 449
+        }
+       },
+       "visible_evidence": {
+        "type": "string",
+        "x-observed-distinct-values": 45
+       },
+       "pitfall_note": {
+        "type": "string",
+        "x-observed-values": {
+         "\"\"": 334,
+         "\"病种先验特征，图注未明示，待人工看图复核\"": 115
+        }
+       },
+       "review_status": {
+        "type": "string",
+        "x-observed-values": {
+         "\"待复核\"": 449
+        }
+       },
+       "observation_id": {
+        "type": "string",
+        "x-observed-values": {
+         "\"OBS-T01-02\"": 101,
+         "\"OBS-A01-02\"": 76,
+         "\"OBS-T01-01\"": 58,
+         "\"OBS-T01-03\"": 51,
+         "\"OBS-A01-01\"": 49,
+         "\"OBS-A01-03\"": 37,
+         "\"OBS-A01-04\"": 24,
+         "\"OBS-T01-04\"": 20,
+         "\"OBS-T01-05\"": 17,
+         "\"OBS-A01-05\"": 11,
+         "\"OBS-T01-06\"": 3,
+         "\"OBS-A01-08\"": 1,
+         "\"OBS-A01-06\"": 1
+        }
+       }
+      },
+      "required": [
+       "category",
+       "core",
+       "en",
+       "layer",
+       "local_roi",
+       "location",
+       "observation_id",
+       "pitfall_note",
+       "review_status",
+       "status",
+       "term_id",
+       "visible_evidence",
+       "zh"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "lesion_roi": {
+     "type": "null",
+     "x-observed-values": {
+      "null": 3368
+     }
+    },
+    "roi_review": {
+     "type": "string",
+     "x-observed-values": {
+      "\"未标注\"": 3368
+     }
+    }
+   },
+   "required": [
+    "lesion_roi",
+    "patterns",
+    "roi_review"
+   ],
+   "additionalProperties": false
+  },
+  "layer3_visible_evidence": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "term_id": {
+      "type": "string",
+      "x-observed-distinct-values": 60
+     },
+     "zh": {
+      "type": "string",
+      "x-observed-distinct-values": 60
+     },
+     "location": {
+      "type": "string",
+      "x-observed-values": {
+       "\"whole_lesion\"": 4837,
+       "\"multiple_sites\"": 654,
+       "\"centre\"": 466,
+       "\"periphery\"": 169
+      }
+     },
+     "evidence": {
+      "type": "string",
+      "x-observed-distinct-values": 351
+     }
+    },
+    "required": [
+     "evidence",
+     "location",
+     "term_id",
+     "zh"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "layer4_intra_disease_contrast": {
+   "type": "object",
+   "properties": {
+    "pair_id": {
+     "type": "string",
+     "x-observed-distinct-values": 1689
+    },
+    "typicality": {
+     "type": "string",
+     "x-observed-values": {
+      "\"典型\"": 1894,
+      "\"非典型\"": 1474
+     }
+    },
+    "slot_type": {
+     "type": "string",
+     "x-observed-values": {
+      "\"typical\"": 1894,
+      "\"variant_contrast\"": 896,
+      "\"atypical\"": 578
+     }
+    },
+    "atypical_reason": {
+     "type": "string",
+     "x-observed-distinct-values": 1475
+    },
+    "key_differences": {
+     "type": "string",
+     "x-observed-distinct-values": 3178
+    }
+   },
+   "required": [
+    "atypical_reason",
+    "key_differences",
+    "pair_id",
+    "slot_type",
+    "typicality"
+   ],
+   "additionalProperties": false
+  },
+  "layer5_pitfalls": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "term_id": {
+      "type": "string",
+      "x-observed-distinct-values": 7
+     },
+     "zh": {
+      "type": "string",
+      "x-observed-values": {
+       "\"通用提醒\"": 2297,
+       "\"红色\"": 814,
+       "\"溃疡\"": 175,
+       "\"痂\"": 112,
+       "\"边界清楚\"": 99,
+       "\"水疱\"": 68,
+       "\"环形\"": 60
+      }
+     },
+     "note": {
+      "type": "string",
+      "x-observed-values": {
+       "\"自动初稿仅基于图注与病种先验，所有形态项需临床医师看图复核后再用于终版教学或训练。\"": 2297,
+       "\"深肤色背景下的红斑易与紫癜或色素沉着混淆，复核时需结合肤色判断\"": 814,
+       "\"浅表糜烂与深达真皮的溃疡易混淆，需核实深度与基底\"": 175,
+       "\"黄色痂易与脓疱混淆，需确认是否存在完整疱壁与脓液\"": 112,
+       "\"高对比度或近距闪光照片可能夸大边界清楚程度\"": 99,
+       "\"破溃后的水疱易仅见糜烂或结痂，需区分原发水疱与次发改变\"": 68,
+       "\"中央被痂或鳞屑覆盖的圆形斑块易误标为环形或非环形，不确定时标为不可判读\"": 60
+      }
+     }
+    },
+    "required": [
+     "note",
+     "term_id",
+     "zh"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "layer6_readability": {
+   "type": "object",
+   "properties": {
+    "overall": {
+     "type": "string",
+     "x-observed-values": {
+      "\"部分可判读\"": 3368
+     }
+    },
+    "buckets": {
+     "type": "object",
+     "properties": {
+      "present": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "x-observed-distinct-values": 60
+       }
+      },
+      "absent": {
+       "type": "array"
+      },
+      "indeterminate": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "x-observed-distinct-values": 60
+       }
+      },
+      "unannotated": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "x-observed-values": {
+         "\"relative_central_pallor\"": 3362,
+         "\"overall_elevation\"": 3360,
+         "\"central_clearing\"": 3355,
+         "\"thick_scale\"": 3351,
+         "\"exudation\"": 3348,
+         "\"excoriation\"": 3332,
+         "\"config_annular\"": 3287,
+         "\"pustule\"": 3260,
+         "\"vesicle\"": 3260,
+         "\"erosion\"": 3243,
+         "\"border_well_defined\"": 3212,
+         "\"fine_scale\"": 3207,
+         "\"crust\"": 3205,
+         "\"ulcer\"": 3155
+        }
+       }
+      },
+      "not_applicable": {
+       "type": "array"
+      }
+     },
+     "required": [
+      "absent",
+      "indeterminate",
+      "not_applicable",
+      "present",
+      "unannotated"
+     ],
+     "additionalProperties": false
+    },
+    "missing_core_terms": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "x-observed-values": {
+       "\"relative_central_pallor\"": 3362,
+       "\"overall_elevation\"": 3360,
+       "\"central_clearing\"": 3355,
+       "\"thick_scale\"": 3351,
+       "\"exudation\"": 3348,
+       "\"excoriation\"": 3332,
+       "\"config_annular\"": 3287,
+       "\"pustule\"": 3260,
+       "\"vesicle\"": 3260,
+       "\"erosion\"": 3243,
+       "\"border_well_defined\"": 3212,
+       "\"fine_scale\"": 3207,
+       "\"crust\"": 3205,
+       "\"ulcer\"": 3155
+      }
+     }
+    }
+   },
+   "required": [
+    "buckets",
+    "missing_core_terms",
+    "overall"
+   ],
+   "additionalProperties": false
+  },
+  "layer7_structured_tag": {
+   "type": "string",
+   "x-observed-distinct-values": 3306
+  },
+  "layer8_atlas_retrieval": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "term_id": {
+      "type": "string",
+      "x-observed-distinct-values": 60
+     },
+     "zh": {
+      "type": "string",
+      "x-observed-distinct-values": 60
+     }
+    },
+    "required": [
+     "term_id",
+     "zh"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "layer9_provenance_and_version": {
+   "type": "object",
+   "properties": {
+    "source_page_url": {
+     "type": "string",
+     "x-observed-distinct-values": 3336
+    },
+    "image_url_or_file": {
+     "type": "string",
+     "x-observed-distinct-values": 3368
+    },
+    "source_id": {
+     "type": "string",
+     "x-observed-distinct-values": 3368
+    },
+    "source_name": {
+     "type": "string",
+     "x-observed-values": {
+      "\"epmc\"": 2280,
+      "\"commons\"": 580,
+      "\"v0.5.1 挂图包（Europe PMC / Wikimedia Commons 等开放来源）\"": 410,
+      "\"openi\"": 89,
+      "\"isic\"": 9
+     }
+    },
+    "source_diagnosis_label": {
+     "type": "string",
+     "x-observed-distinct-values": 1635
+    },
+    "source_diagnosis_basis": {
+     "type": "string",
+     "x-observed-values": {
+      "\"临床诊断\"": 2276,
+      "\"来源未说明\"": 1077,
+      "\"病理确诊\"": 9,
+      "\"病理/实验室确诊\"": 6
+     }
+    },
+    "attribution": {
+     "type": "string",
+     "x-observed-distinct-values": 2513
+    },
+    "license": {
+     "type": "string",
+     "x-observed-values": {
+      "\"CC BY\"": 1007,
+      "\"CC BY 4.0\"": 757,
+      "\"CC BY-NC 4.0\"": 444,
+      "\"CC BY-NC-SA 4.0\"": 278,
+      "\"CC BY-NC 3.0\"": 142,
+      "\"CC BY-NC-SA 3.0\"": 141,
+      "\"CC BY-SA 4.0\"": 139,
+      "\"CC BY-SA 3.0\"": 137,
+      "\"Public Domain\"": 130,
+      "\"CC0 1.0\"": 71,
+      "\"CC BY 3.0\"": 44,
+      "\"CC BY 2.0\"": 35,
+      "\"CC BY-SA 2.0\"": 16,
+      "\"CC BY 2.5\"": 12,
+      "\"CC BY 1.0\"": 5,
+      "\"CC BY-SA 2.5\"": 4,
+      "\"SCIN Data Use License\"": 3,
+      "\"CC BY-SA 1.0\"": 1,
+      "\"Public domain\"": 1,
+      "\"CC0\"": 1
+     }
+    },
+    "license_tier": {
+     "type": "string",
+     "x-observed-values": {
+      "\"A\"": 2363,
+      "\"B\"": 1005
+     }
+    },
+    "usage_scope": {
+     "type": "string",
+     "x-observed-values": {
+      "\"A档·商业用（AI训练 / ECIP 1 测试 / ELZAD DERM 全球性皮肤性病教育付费课程）\"": 2363,
+      "\"B档·ELZAD DERM 教育用（非商业）\"": 1005
+     }
+    },
+    "image_nature": {
+     "type": "string",
+     "x-observed-values": {
+      "\"真实临床照片\"": 3368
+     }
+    },
+    "lexicon_version": {
+     "type": "string",
+     "x-observed-values": {
+      "\"ELZAD-LEX 0.1\"": 3368
+     }
+    },
+    "annotator": {
+     "type": "string",
+     "x-observed-values": {
+      "\"auto_pipeline_v1\"": 1218,
+      "\"auto_pipeline_r2\"": 1088,
+      "\"auto_pipeline_tier_b\"": 652,
+      "\"auto_pipeline_v051_supplement\"": 410
+     }
+    },
+    "annotated_date": {
+     "type": "string",
+     "x-observed-values": {
+      "\"2026-12-23\"": 1740,
+      "\"2026-12-22\"": 1218,
+      "\"2026-12-24\"": 410
+     }
+    },
+    "reviewer": {
+     "type": "string",
+     "x-observed-values": {
+      "\"Elzad\"": 3368
+     }
+    },
+    "review_status": {
+     "type": "string",
+     "x-observed-values": {
+      "\"待复核\"": 3368
+     }
+    },
+    "record_version": {
+     "type": "string",
+     "x-observed-values": {
+      "\"v1\"": 3368
+     }
+    },
+    "correction_note": {
+     "type": "string",
+     "x-observed-values": {
+      "\"\"": 2958,
+      "\"v0.5.1 新挂图补充记录：依据挂图表 visual_basis 看图说明与署名自动生成初稿，未经专家复核。\"": 410
+     }
+    },
+    "license_url": {
+     "type": "string",
+     "x-observed-values": {
+      "\"https://creativecommons.org/licenses/by-nc/4.0/\"": 103,
+      "\"http://creativecommons.org/licenses/by-nc-sa/3.0\"": 61,
+      "\"http://creativecommons.org/licenses/by-nc/4.0/\"": 42,
+      "\"https://creativecommons.org/licenses/by/4.0/\"": 39,
+      "\"https://creativecommons.org/licenses/by-nc-sa/4.0/\"": 37,
+      "\"http://creativecommons.org/licenses/by-nc/3.0/\"": 35,
+      "\"http://creativecommons.org/licenses/by-nc-sa/4.0\"": 27,
+      "\"https://creativecommons.org/licenses/by-nc/3.0/\"": 22,
+      "\"http://creativecommons.org/licenses/by-nc/4.0\"": 9,
+      "\"http://creativecommons.org/licenses/by-nc/3.0\"": 9,
+      "\"http://www.creativecommons.org/licenses/by-nc/4.0/\"": 4,
+      "\"https://github.com/google-research-datasets/scin/blob/main/LICENSE\"": 3,
+      "\"https://creativecommons.org/licenses/by/3.0/\"": 3,
+      "\"https://creativecommons.org/licenses/by/3.0\"": 2,
+      "\"https://creativecommons.org/licenses/by-sa/3.0\"": 2,
+      "\"http://creativecommons.org/licenses/by/4.0/\"": 2,
+      "\"http://creativecommons.org/licenses/by-nc-sa/4.0/\"": 2,
+      "\"http://creativecommons.org/licenses/by/2.0\"": 1,
+      "\"https://creativecommons.org/licenses/by-sa/4.0\"": 1,
+      "\"\"": 1,
+      "\"http://creativecommons.org/licenses/by/4.0\"": 1,
+      "\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\"": 1,
+      "\"http://creativecommons.org/licenses/by/2.5/\"": 1,
+      "\"https://creativecommons.org/licenses/by-nc-sa/3.0/\"": 1,
+      "\"https://creativecommons.org/licenses/by-nc/4.0/legalcode\"": 1
+     }
+    },
+    "license_class": {
+     "type": "string",
+     "x-observed-values": {
+      "\"teaching_only_nc\"": 353,
+      "\"commercial_ok\"": 54,
+      "\"scin_data_use_license\"": 3
+     }
+    },
+    "internal_teaching_only": {
+     "type": "boolean",
+     "x-observed-values": {
+      "false": 343,
+      "true": 67
+     }
+    },
+    "visual_basis": {
+     "type": "string",
+     "x-observed-distinct-values": 408
+    },
+    "sha256": {
+     "type": "string",
+     "x-observed-distinct-values": 410
+    }
+   },
+   "required": [
+    "annotated_date",
+    "annotator",
+    "attribution",
+    "correction_note",
+    "image_nature",
+    "image_url_or_file",
+    "lexicon_version",
+    "license",
+    "license_tier",
+    "record_version",
+    "review_status",
+    "reviewer",
+    "source_diagnosis_basis",
+    "source_diagnosis_label",
+    "source_id",
+    "source_name",
+    "source_page_url",
+    "usage_scope"
+   ],
+   "x-optional-keys": {
+    "internal_teaching_only": {
+     "present": 410,
+     "of_objects": 3368
+    },
+    "license_class": {
+     "present": 410,
+     "of_objects": 3368
+    },
+    "license_url": {
+     "present": 410,
+     "of_objects": 3368
+    },
+    "sha256": {
+     "present": 410,
+     "of_objects": 3368
+    },
+    "visual_basis": {
+     "present": 410,
+     "of_objects": 3368
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "background",
+  "category_code",
+  "disease_en",
+  "disease_id",
+  "disease_zh",
+  "icd11_code",
+  "icd_version",
+  "image_id",
+  "layer1_morphology",
+  "layer2_visual_pattern_and_roi",
+  "layer3_visible_evidence",
+  "layer4_intra_disease_contrast",
+  "layer5_pitfalls",
+  "layer6_readability",
+  "layer7_structured_tag",
+  "layer8_atlas_retrieval",
+  "layer9_provenance_and_version",
+  "pair_id",
+  "schema"
+ ],
+ "additionalProperties": false,
+ "x-derived-from": {
+  "record_files": [
+   {
+    "sha256": "a7ebea8907dcde4936c7e9a29840842e257bd2a729e8407e57903edb05849f6a",
+    "records": 2306
+   },
+   {
+    "sha256": "ba2ce430684b25ec2149797dc9111554227f00758a4b3e2d7370ebc58687e4a5",
+    "records": 57
+   },
+   {
+    "sha256": "59fd1ddcc66f9b66098ea73e5a71135695fe6facd0f0106032caa3a892797627",
+    "records": 652
+   },
+   {
+    "sha256": "144a341630cd76e48a838d6035a81d457c4091a1c7b815ec6dd7b5842abeafc6",
+    "records": 353
+   }
+  ],
+  "total_records": 3368,
+  "spec_sha256": "f1a623b54c27f84d35c1fd535cf15dac8665ef170eb31b885a4e1e3b350b4e01",
+  "spec_note": "nine_layer_spec_v2.txt is an excerpt: its first line is mid-sentence and its first page marker is \"Page 5 of 16\"; pages 1-4 are not present. It refers to 《JSON导出格式说明.md》, which was not found on disk.",
+  "method": "Keys, types and required/optional status inferred from all records; required = key present in every object at that path; additionalProperties=false because no other keys occur. x-observed-* fields are informational only."
+ },
+ "x-layer-map": {
+  "header": [
+   "schema",
+   "image_id",
+   "pair_id",
+   "icd_version",
+   "icd11_code",
+   "disease_id",
+   "disease_zh",
+   "disease_en",
+   "category_code"
+  ],
+  "background": "background.{anatomical_site, fitzpatrick_skin_type, age_group}",
+  "layer1": "layer1_morphology[] (皮损形态)",
+  "layer2": "layer2_visual_pattern_and_roi.{patterns[], lesion_roi, roi_review} (视觉模式与定位)",
+  "layer3": "layer3_visible_evidence[] (可见证据)",
+  "layer4": "layer4_intra_disease_contrast (同病形态对照)",
+  "layer5": "layer5_pitfalls[] (标注易错点)",
+  "layer6": "layer6_readability (可判读性)",
+  "layer7": "layer7_structured_tag (结构化标签)",
+  "layer8": "layer8_atlas_retrieval[] (图谱检索)",
+  "layer9": "layer9_provenance_and_version (来源与版本)"
+ },
+ "x-variant-notes": [
+  "master records (pre-v0.5.1 images): layer9 has 18 keys.",
+  "v0.5.1 supplement records: layer9 adds license_url, license_class, internal_teaching_only, visual_basis, sha256 (23 keys).",
+  "lesion_roi and local_roi are null in every record; roi_review is \"未标注\" in every record.",
+  "Record review_status is \"待复核\" in every record and every observation."
+ ],
+ "x-validation": {
+  "validator": "python jsonschema Draft202012Validator",
+  "per_file": {
+   "ELZAD_DERM_Atlas_TierA_Commercial_Backup_20261224/tier_a_master_9layer.jsonl": {
+    "records": 2306,
+    "errors": 0,
+    "sample": []
+   },
+   "ELZAD_DERM_Atlas_TierA_Commercial_Backup_20261224/tier_a_v051_9layer_supplement.jsonl": {
+    "records": 57,
+    "errors": 0,
+    "sample": []
+   },
+   "ELZAD_DERM_Atlas_TierB_EducationNC_Backup_20261224/tier_b_master_9layer.jsonl": {
+    "records": 652,
+    "errors": 0,
+    "sample": []
+   },
+   "ELZAD_DERM_Atlas_TierB_EducationNC_Backup_20261224/tier_b_v051_9layer_supplement.jsonl": {
+    "records": 353,
+    "errors": 0,
+    "sample": []
+   }
+  },
+  "total_errors": 0,
+  "negative_control_extra_key_rejected": true,
+  "negative_control_wrong_type_rejected": true
+ }
+}

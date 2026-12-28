@@ -1,0 +1,227 @@
+{
+  "package": "ELZAD_Derm_Sample20_Open_v1.0",
+  "version": "1.0",
+  "channel": "GitHub + Hugging Face (free open sample)",
+  "annotation_licence": "CC BY-NC 4.0 (ELZAD original annotations)",
+  "image_licence": "upstream CC BY / CC BY 4.0 per sample_attribution.csv",
+  "annotation_records": 20,
+  "status": "v1.0 AI-Assisted Structured Standard (Physician Clinical Sign-off Pending)",
+  "notes": [
+    "20 adult commercial-eligible CC BY / CC BY 4.0 images from the approved clean Starter-500 pool; 0 minors/newborns; 0 Tier-B.",
+    "Two previously included minor images were replaced with approved adult images.",
+    "Metadata-verified dark-skin cases among the 20: 2.",
+    "Sample-20 ELZAD annotations are licensed CC BY-NC 4.0."
+  ],
+  "generated_at": "2026-12-28T11:07:15-08:00",
+  "publisher": "Abuduhake Yilizhati, operating as ELZAD Derm Atlas™",
+  "contact": "elzade776@gmail.com",
+  "file_count": 34,
+  "image_count": 20,
+  "total_bytes": 1385931,
+  "files": [
+    {
+      "path": "DATA_CARD.md",
+      "bytes": 5788,
+      "sha256": "7557253282bf0c7bc36cd350fb4eb6f8356d9f76d634dbf1cb2e0f464cdffb29",
+      "is_image": false
+    },
+    {
+      "path": "ELZAD_Commercial_Data_License_v1.0.md",
+      "bytes": 23007,
+      "sha256": "42b28f716a327be924b18abee30318879bcd4854d16875f9ab35067d7fc0e052",
+      "is_image": false
+    },
+    {
+      "path": "LICENSE_ANNOTATIONS_CC_BY_NC_4.0.txt",
+      "bytes": 1554,
+      "sha256": "383ef96f34faaaeac69a2d7a5f2057ccf56827aa7604482a1e554abbd0a48005",
+      "is_image": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 12162,
+      "sha256": "e774c79cf1869de46a38fda27e4bf44056337437e2e72ceee82ab24c17171dd4",
+      "is_image": false
+    },
+    {
+      "path": "SOURCE_README_sample_pack_20.md",
+      "bytes": 2187,
+      "sha256": "3e83a3d46c4b74d93f866a03505f13bd051a01cd0c72c28d0be6a103dc089439",
+      "is_image": false
+    },
+    {
+      "path": "benchmark/eval_dermvlm_9l.py",
+      "bytes": 30153,
+      "sha256": "95f0566a0b681737b18d06127c6b0baf4f542381823ba434b60e545762b825c0",
+      "is_image": false
+    },
+    {
+      "path": "benchmark/fixtures/fitzpatrick_sidecar.sample.json",
+      "bytes": 188,
+      "sha256": "db4e655463d7810159f8365e21baf9f5dd0eba898f255d8a8cbe1f8b17989f15",
+      "is_image": false
+    },
+    {
+      "path": "benchmark/fixtures/ground_truth.sample.jsonl",
+      "bytes": 20797,
+      "sha256": "1b5198aed344797dfe2a9ad4f2970c7f970fb6150f9b50668717535fbecb37ae",
+      "is_image": false
+    },
+    {
+      "path": "benchmark/fixtures/make_fixtures.py",
+      "bytes": 9343,
+      "sha256": "ef5afd67612a5e7cdbf316b03a4fa5b1ead550a0cf8f17a42532f99ee7f54c38",
+      "is_image": false
+    },
+    {
+      "path": "benchmark/fixtures/predictions.model_a.sample.jsonl",
+      "bytes": 17502,
+      "sha256": "77798d649a6439a7ab5c0df9b44ae1391cd2791465b847722e50812c1e1ddfb8",
+      "is_image": false
+    },
+    {
+      "path": "benchmark/fixtures/predictions.model_b.sample.jsonl",
+      "bytes": 20440,
+      "sha256": "d43dffd3cebda8b6f5325b875baac55eb628e693dd7034974e3b5e3a456f0db1",
+      "is_image": false
+    },
+    {
+      "path": "images/01_tinea_corporis.webp",
+      "bytes": 35954,
+      "sha256": "46332ccf74b0e28296a7af23482b41b1bece63b148937fec631a0c2217365271",
+      "is_image": true
+    },
+    {
+      "path": "images/02_urticaria.webp",
+      "bytes": 31586,
+      "sha256": "2744d0adf74649985ffc7b9ebfd653fc60a74a7107b4533073999b30ae213d6f",
+      "is_image": true
+    },
+    {
+      "path": "images/03_melanocytic_naevus.webp",
+      "bytes": 50608,
+      "sha256": "6c6c4b9366475bb59f67ebad9822c282743757579743af4b891325dcb7c5c63b",
+      "is_image": true
+    },
+    {
+      "path": "images/04_seborrhoeic_keratosis.webp",
+      "bytes": 8892,
+      "sha256": "5188855d753f4ce70bcc21c93476d8b927fcaf465a9cb73e6ae3fd8eecb64780",
+      "is_image": true
+    },
+    {
+      "path": "images/05_scabies.webp",
+      "bytes": 28960,
+      "sha256": "10426df1774ec5bde9353df04ac3d48064082b05312dbd4e2e7f523093ac20e9",
+      "is_image": true
+    },
+    {
+      "path": "images/06_dermatofibroma.webp",
+      "bytes": 16904,
+      "sha256": "a649d4e831f9411f490b1a479bff05f0f01f7baeeeb025830038ac18e8c002df",
+      "is_image": true
+    },
+    {
+      "path": "images/07_erysipelas.webp",
+      "bytes": 28034,
+      "sha256": "b145ef9f1015a6bf6665df6f39f83d8f4260e82e233abcd07f91e241e699aaf4",
+      "is_image": true
+    },
+    {
+      "path": "images/08_who_0903.webp",
+      "bytes": 34112,
+      "sha256": "7f92cf35ce884162d6fc66f31360492f7c6a49f507b332d2551ad9b9140fb86f",
+      "is_image": true
+    },
+    {
+      "path": "images/09_darier_disease.webp",
+      "bytes": 34842,
+      "sha256": "fe987889cd01ea1b4d17c8dcb4a56bbe6c5f75f024ac2153d68a59da74acbd43",
+      "is_image": true
+    },
+    {
+      "path": "images/10_necrobiosis_lipoidica.webp",
+      "bytes": 33932,
+      "sha256": "3e5ed8f291d19e8aa6ce163d87b1cffbf1b7d113aad74d5643523531ab4b2e68",
+      "is_image": true
+    },
+    {
+      "path": "images/11_streptococcal_cellulitis.webp",
+      "bytes": 14194,
+      "sha256": "8630de4d17b7f071e9aeed11b7e80199d672b368de6f63bc637ca69d075fbb35",
+      "is_image": true
+    },
+    {
+      "path": "images/12_who_2618.webp",
+      "bytes": 90878,
+      "sha256": "af888d06298be02b83dac8da5a6da57c70b74ca33285f44c290b6841b024286a",
+      "is_image": true
+    },
+    {
+      "path": "images/13_who_2274.webp",
+      "bytes": 33610,
+      "sha256": "9e0e02822695f5ef9c318a379faca96d113be2f13db1fc0c8f3fa0d307bfb50b",
+      "is_image": true
+    },
+    {
+      "path": "images/14_who_1785.webp",
+      "bytes": 10432,
+      "sha256": "c124386ae8682e460c9d8f9ce6c6cff4d5a5fe3ec31abb5924c54ae25bddb5a2",
+      "is_image": true
+    },
+    {
+      "path": "images/15_who_2289.webp",
+      "bytes": 32694,
+      "sha256": "ee1045897e94f46c17136cda8f0f988b9ceab5d5a8f0c4b6b1f52b53ba010b81",
+      "is_image": true
+    },
+    {
+      "path": "images/16_who_1772.jpg",
+      "bytes": 86156,
+      "sha256": "a4d968fd3836cabb2aed527cd555d9842a631ce93b057ba2cdfdb24024d0a47a",
+      "is_image": true
+    },
+    {
+      "path": "images/17_who_0525.webp",
+      "bytes": 67928,
+      "sha256": "208d4fe71ef2a884f7a744ee5bf73ef10c299af716949de11d57d9b81a8e0960",
+      "is_image": true
+    },
+    {
+      "path": "images/18_tungiasis.webp",
+      "bytes": 31670,
+      "sha256": "b707cac7898fdadb8849ff7b6c4232d0eaf3cbfbaeec7d4a303f003fe1d0ff6b",
+      "is_image": true
+    },
+    {
+      "path": "images/19_who_0393.webp",
+      "bytes": 68620,
+      "sha256": "74d2aa930a6f35ba102d223d34c6ba1ffdfed797f9ba6c082faffebba1ff832a",
+      "is_image": true
+    },
+    {
+      "path": "images/20_tinea_pedis.webp",
+      "bytes": 19356,
+      "sha256": "904eca3b2a52567926b76f54d66f57166c46c6036be1d752207a287de7e52398",
+      "is_image": true
+    },
+    {
+      "path": "sample_9layer.json",
+      "bytes": 456320,
+      "sha256": "0a7b00d915e07e194bb140f2bfa290548be9898eef362f56268fa93f163890d1",
+      "is_image": false
+    },
+    {
+      "path": "sample_attribution.csv",
+      "bytes": 2706,
+      "sha256": "b0eb9c9802b19dc4ed60d24fd6ceee771b964c962240ac3c55daa2cc0528c9ce",
+      "is_image": false
+    },
+    {
+      "path": "schemas/nine_layer_schema_v2.json",
+      "bytes": 24422,
+      "sha256": "cf5815f32392d896db60823b114539cf5b0c15bd801ab3c0b8cd68f8d9032c56",
+      "is_image": false
+    }
+  ]
+}

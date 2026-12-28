@@ -1,0 +1,21 @@
+image_id,disease_id,icd11,author,source,license,source_url
+IMG-TINEA_CORPORIS-A-01,tinea_corporis,1F28,Soares JJ et al.,epmc,CC BY 4.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC7838091/#fig0005
+IMG-EB00-A-01,urticaria,EB00,Qaiser et al.,epmc,CC BY,https://pmc.ncbi.nlm.nih.gov/articles/PMC13432091/#FIG1
+IMG-2F20.0-T-01,melanocytic_naevus,2F20.0,Memorial Sloan Kettering Cancer Center,isic,CC BY,https://api.isic-archive.com/images/ISIC_8092280/
+IMG-2F21.0-A-01,seborrhoeic_keratosis,2F21.0,Federal University of Espírito Santo (UFES),isic,CC BY,https://api.isic-archive.com/images/ISIC_1133607/
+IMG-1G04-A-01,scabies,1G04,El Yamani L et al.,epmc,CC BY,https://pmc.ncbi.nlm.nih.gov/articles/PMC13380326/#FIG1
+IMG-2F23.0-A-01,dermatofibroma,2F23.0,Alakrash et al.,epmc,CC BY 4.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC12452420/#dermatopathology-12-00028-f001
+IMG-1B70.0-T-01,erysipelas,1B70.0,Zhang et al.,epmc,CC BY 4.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC12626943/#f2
+IMG-WHO_0903-T-01,who_0903,EA10,Drago F et al.,epmc,CC BY 4.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC11768941/#viruses-17-00119-f001
+IMG-DARIER_DISEASE-T-01,darier_disease,EC20.2,Giannakopoulos K et al.,epmc,CC BY,https://pmc.ncbi.nlm.nih.gov/articles/PMC12118073/#f1
+IMG-EE80.1-T-01,necrobiosis_lipoidica,EE80.1,Sherif Mohamed et al.,epmc,CC BY,https://pmc.ncbi.nlm.nih.gov/articles/PMC13032155/#FIG1
+IMG-1B70.1-T-01,who_0198,1B70.1,Saito Y et al.,epmc,CC BY,https://pmc.ncbi.nlm.nih.gov/articles/PMC5576416/#fig1
+IMG-WHO_2618-T-01,who_2618,2F22,Ballaji M et al.,epmc,CC BY,https://pmc.ncbi.nlm.nih.gov/articles/PMC13507918/#FIG2
+IMG-WHO_2274-A-01,who_2274,EC20.30,Khan A et al.,epmc,CC BY,https://pmc.ncbi.nlm.nih.gov/articles/PMC11187788/#FIG3
+IMG-WHO_1785-T-01,who_1785,EB90.1,Patel DR et al.,epmc,CC BY,https://pmc.ncbi.nlm.nih.gov/articles/PMC10226610/#FIG1
+IMG-WHO_2289-T-01,who_2289,EC20.32,Mansour MR et al.,epmc,CC BY 4.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC11208767/#fig1
+IMG-ED60-T-P01-who_1891,who_1772,5A74.0,"Gandhi P, Gandhi P, Solanki S et al. Autoimmune Polyglandular Syndrome Type II. Cureus 2026. Figure 2. CC BY 4.0. https://pmc.ncbi.nlm.nih.gov/articles/PMC13356866/",europe_pmc,CC BY 4.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC13356866/
+IMG-1F66.3-T-01,who_0525,1F66.3,Ahamed et al.,epmc,CC BY 4.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC13551805/#Fig1
+IMG-1G05-T-01,who_0583,1G05,Luna et al.,epmc,CC BY 4.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC10200815/#fig0003
+IMG-1F24-T-01,who_0393,1F24,Wadhwa G et al.,epmc,CC BY,https://pmc.ncbi.nlm.nih.gov/articles/PMC13615861/#FIG1
+IMG-1F28.2-T-01,tinea_pedis,1F28.2,Sookdar S et al.,epmc,CC BY,https://pmc.ncbi.nlm.nih.gov/articles/PMC11265540/#FIG1

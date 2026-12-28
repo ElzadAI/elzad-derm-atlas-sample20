@@ -1,0 +1,25 @@
+ELZAD Derm 9-Layer Morphology — 20-case Sample Pack: licence notice
+
+ELZAD original 9-layer annotations (sample_9layer.json, and the ELZAD annotation content
+described in README.md and DATA_CARD.md)
+  Copyright (c) 2026 Abuduhake Yilizhati, operating as ELZAD Derm Atlas™.
+  Licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+  Licence text: https://creativecommons.org/licenses/by-nc/4.0/
+  Legal code:   https://creativecommons.org/licenses/by-nc/4.0/legalcode
+  You may share and adapt these annotations for non-commercial purposes, with attribution:
+  "ELZAD Derm Atlas™ 9-layer morphology dataset, Abuduhake Yilizhati (operating as ELZAD Derm Atlas™), v1.0".
+
+Upstream images (images/)
+  The 20 upstream images are NOT covered by the CC BY-NC 4.0 annotation licence. Each remains
+  under its own CC BY / CC BY 4.0 licence and must be attributed to its original author as listed
+  in sample_attribution.csv. The annotation licence does not relicense the images.
+
+Evaluation code (benchmark/eval_dermvlm_9l.py)
+  Provided for use with this sample for research and evaluation. Full-dataset terms are set by
+  the ELZAD Commercial Data License v1.0.
+
+v1.0 AI-Assisted Structured Standard (Board-Certified Physician Clinical Sign-off Pending).
+Non-Diagnostic, Research, AI Evaluation & Medical Education Use Only. Not a medical device.
+ELZAD teaching prototypes and synthetic illustrations are stylized, AI-assisted educational visuals and are not real clinical photographs.
+
+Contact: elzade776@gmail.com
