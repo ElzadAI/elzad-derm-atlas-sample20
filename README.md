@@ -141,11 +141,13 @@ Real-data format self-test: `python3 benchmark/eval_dermvlm_9l.py --ground-truth
 
 ## Full dataset
 
-Paid commercial tiers are available via Polar.sh. Until the Polar.sh product URL is live, request the current link at elzade776@gmail.com.
+Paid commercial tiers are available now via Polar.sh (secure Stripe checkout, instant digital download). Questions: elzade776@gmail.com.
 
-- **$299 Starter-500 + Eval-100** — strictly screened 500-case commercial-eligible adult subset plus the 100-case DermVLM-9L evaluation set. This $299 tier does not include the full 2,547-image Tier-A-Clean inventory.
-- **$1,499 Commercial Ontology** — commercial dataset tier with the 3,337-entry WHO/ICD-11 bilingual ontology catalogue.
-- **$4,999 Enterprise SOW** — enterprise custom statement of work, on request.
+- **[$299 Starter-500 + Eval-100 — Buy](https://buy.polar.sh/polar_cl_CI0pzslPdHJLbmFCmqjF3iluWcOHmuBBXkpZf3TBuOy)** — strictly screened 500-case commercial-eligible adult subset plus the 100-case DermVLM-9L evaluation set. This $299 tier does not include the full 2,547-image Tier-A-Clean inventory.
+- **[$1,499 Commercial Ontology Pro — Buy](https://buy.polar.sh/polar_cl_jt5fPW0OCPPT1l19NXEA35d7MYQtAAVLsrSa61VxkxM)** — commercial dataset tier with the 3,337-entry WHO/ICD-11 bilingual ontology catalogue.
+- **[$4,999 Enterprise Dataset & License Pack — Buy](https://buy.polar.sh/polar_cl_rblukVtvrTvWelyifrLWCrC6G6Ebb6IbfOkHb12MtOm)** — enterprise dataset and licence pack (digital files and licence only).
+
+All tiers: Research & AI Benchmarking Only — Non-SaMD. Physician Clinical Sign-off Pending. WHO ICD-11 MMS (2025-01), CC BY-ND 3.0 IGO; no WHO endorsement implied.
 
 Licence for paid tiers: `ELZAD_Commercial_Data_License_v1.0.md` in this repository. The free sample annotations remain CC BY-NC 4.0; upstream images remain under their own CC BY / CC BY 4.0 licences.
 
