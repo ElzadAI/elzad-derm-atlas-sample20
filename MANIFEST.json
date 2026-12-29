@@ -17,30 +17,30 @@
   "contact": "elzade776@gmail.com",
   "file_count": 34,
   "image_count": 20,
-  "total_bytes": 1386751,
+  "total_bytes": 1387162,
   "files": [
     {
       "path": "DATA_CARD.md",
       "bytes": 5788,
-      "sha256": "7557253282bf0c7bc36cd350fb4eb6f8356d9f76d634dbf1cb2e0f464cdffb29",
+      "sha256": "666627a83746f5482c0a870717e8edbe89be2b9e39d7a66b4c9ee29c3e053d82",
       "is_image": false
     },
     {
-      "path": "ELZAD_Commercial_Data_License_v1.0.md",
-      "bytes": 23007,
-      "sha256": "42b28f716a327be924b18abee30318879bcd4854d16875f9ab35067d7fc0e052",
+      "path": "ELZAD_Commercial_Data_License_v1.1.md",
+      "bytes": 23418,
+      "sha256": "4ae98e1f45fddcfd832502612da2f0d2dbb443787413f8622c05d74474b9b469",
       "is_image": false
     },
     {
       "path": "LICENSE_ANNOTATIONS_CC_BY_NC_4.0.txt",
       "bytes": 1554,
-      "sha256": "383ef96f34faaaeac69a2d7a5f2057ccf56827aa7604482a1e554abbd0a48005",
+      "sha256": "84e49dd9bbc22a8d554e5fe19bfbd83e41618bcf452e690854550b83bdd3ba54",
       "is_image": false
     },
     {
       "path": "README.md",
       "bytes": 12982,
-      "sha256": "b180207f6698c0a1bfcb04cccd25c3da7e6423052c8fe194c0891dc0e06b9797",
+      "sha256": "2abd472642a8e41fba4cb3700589c6f5bb95b01e02ec0d84055c62831c361ab5",
       "is_image": false
     },
     {

@@ -16,7 +16,7 @@ Upstream images (images/)
 
 Evaluation code (benchmark/eval_dermvlm_9l.py)
   Provided for use with this sample for research and evaluation. Full-dataset terms are set by
-  the ELZAD Commercial Data License v1.0.
+  the ELZAD Commercial Data License v1.1.
 
 v1.0 AI-Assisted Structured Standard (Board-Certified Physician Clinical Sign-off Pending).
 Non-Diagnostic, Research, AI Evaluation & Medical Education Use Only. Not a medical device.

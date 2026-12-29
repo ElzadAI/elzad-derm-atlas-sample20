@@ -70,7 +70,7 @@ Images are clinical photographs from public sources. Internal review excluded im
 
 ## Licence
 
-Sample annotations: the ELZAD original 9-layer annotations in this free 20-case sample are licensed under **CC BY-NC 4.0** (Creative Commons Attribution-NonCommercial 4.0 International), for non-commercial research and evaluation, with attribution. Upstream images: the 20 upstream images remain subject to their own **CC BY / CC BY 4.0** licences and attribution, as listed per image in the Attribution Index. The CC BY-NC 4.0 licence on the ELZAD annotations does not change those upstream image licences. Full dataset: ELZAD Commercial Data License v1.0.
+Sample annotations: the ELZAD original 9-layer annotations in this free 20-case sample are licensed under **CC BY-NC 4.0** (Creative Commons Attribution-NonCommercial 4.0 International), for non-commercial research and evaluation, with attribution. Upstream images: the 20 upstream images remain subject to their own **CC BY / CC BY 4.0** licences and attribution, as listed per image in the Attribution Index. The CC BY-NC 4.0 licence on the ELZAD annotations does not change those upstream image licences. Full dataset: ELZAD Commercial Data License v1.1.
 
 ## Contact
 

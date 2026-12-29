@@ -152,13 +152,13 @@ Paid commercial tiers are available now via Polar.sh (secure Stripe checkout, in
 
 All tiers: Research & AI Benchmarking Only — Non-SaMD. Physician Clinical Sign-off Pending. WHO ICD-11 MMS (2025-01), CC BY-ND 3.0 IGO; no WHO endorsement implied.
 
-Licence for paid tiers: `ELZAD_Commercial_Data_License_v1.0.md` in this repository. The free sample annotations remain CC BY-NC 4.0; upstream images remain under their own CC BY / CC BY 4.0 licences.
+Licence for paid tiers: `ELZAD_Commercial_Data_License_v1.1.md` in this repository. The free sample annotations remain CC BY-NC 4.0; upstream images remain under their own CC BY / CC BY 4.0 licences.
 
 ## Licence
 
 - **ELZAD original 9-layer annotations** in this free 20-case sample: **CC BY-NC 4.0** (Creative Commons Attribution-NonCommercial 4.0 International). You may share and adapt the annotations for non-commercial research and evaluation, with attribution to ELZAD Derm Atlas™, Abuduhake Yilizhati.
 - **Upstream images:** the 20 upstream images remain subject to their own **CC BY / CC BY 4.0** licences and attribution, as listed per image in `sample_attribution.csv`. The annotation licence does not relicense those images.
-- **Full dataset:** ELZAD Commercial Data License v1.0 (available with the paid dataset packages).
+- **Full dataset:** ELZAD Commercial Data License v1.1 (available with the paid dataset packages).
 
 ## Citation
 
@@ -175,7 +175,7 @@ ELZAD Derm Atlas™ 9-layer morphology dataset, Abuduhake Yilizhati (operating a
 | schemas/nine_layer_schema_v2.json | 9-layer record schema |
 | benchmark/eval_dermvlm_9l.py, benchmark/fixtures/ | DermVLM-9L evaluator and synthetic self-test fixtures |
 | LICENSE_ANNOTATIONS_CC_BY_NC_4.0.txt | Licence notice for the ELZAD annotations (CC BY-NC 4.0) |
-| ELZAD_Commercial_Data_License_v1.0.md | ELZAD Commercial Data License v1.0 for paid commercial tiers |
+| ELZAD_Commercial_Data_License_v1.1.md | ELZAD Commercial Data License v1.1 for paid commercial tiers |
 | MANIFEST.json, SHA256SUMS.txt | File list with SHA-256 checksums |
 
 ELZAD teaching prototypes and synthetic illustrations are stylized, AI-assisted educational visuals and are not real clinical photographs.
