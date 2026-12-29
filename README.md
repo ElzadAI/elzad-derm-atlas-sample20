@@ -5,6 +5,7 @@ Structured dermatology morphology annotations for evaluating vision-language mod
 > **Status:** v1.0 AI-Assisted Structured Standard (Physician Clinical Sign-off Pending).
 > **Use:** Strictly non-SaMD research, educational, and VLM morphology-evaluation benchmark use only. Not for clinical diagnosis, triage, screening, or treatment.
 > **Operator:** Abuduhake Yilizhati. Contact: elzade776@gmail.com.
+> **Hugging Face mirror:** [elzad-derm/elzad-derm-atlas-sample20](https://huggingface.co/datasets/elzad-derm/elzad-derm-atlas-sample20) (gated, automatic approval; same free 20-case sample).
 > **Sample contents:** 20 adult commercial-eligible CC BY / CC BY 4.0 images (0 minors/newborns, 0 Tier-B), covering 20 distinct diseases, each with a strict 1:1 whole-image 9-layer structured annotation. The 20 ELZAD annotations are licensed **CC BY-NC 4.0**. Metadata-verified dark-skin cases in this 20-case pack: **2**. No Fitzpatrick grade in this pack is a visual estimate.
 
 ## What this is
@@ -140,6 +141,8 @@ Outputs: `<model>.metrics.json`, `<model>.report.md`, `leaderboard.md`.
 Real-data format self-test: `python3 benchmark/eval_dermvlm_9l.py --ground-truth sample_9layer.json ...` (reads the 20-case file read-only). Result on 2026-12-27: PASS, exit code 0. 20 records parsed; identity scoring 1.0 overall and on L1–L9; a deliberately perturbed prediction set scored 0.918 and the omitted record was detected.
 
 ## Full dataset
+
+The same free 20-case sample is also on Hugging Face: [elzad-derm/elzad-derm-atlas-sample20](https://huggingface.co/datasets/elzad-derm/elzad-derm-atlas-sample20).
 
 Paid commercial tiers are available now via Polar.sh (secure Stripe checkout, instant digital download). Questions: elzade776@gmail.com.
 
